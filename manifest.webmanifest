@@ -1,0 +1,18 @@
+{
+  "name": "DailyCal \u2014 Calorie Tracker",
+  "short_name": "DailyCal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f2",
+  "theme_color": "#123c35",
+  "description": "A simple daily food and calorie tracker.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
